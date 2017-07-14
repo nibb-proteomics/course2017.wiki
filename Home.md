@@ -25,6 +25,7 @@ Greco, T.M., Yu, F., Guise, A.J., and Cristea, I.M. (2011). Nuclear import of hi
 Joshi, P., Greco, T.M., Guise, A.J., Luo, Y., Yu, F., Nesvizhskii, A.I., and Cristea, I.M. (2013). The functional interactome landscape of the human histone deacetylase family. Mol. Syst. Biol. 9, 672–672.
 
 Ma, B., and Johnson, R. (2012). De novo sequencing and homology searching. Mol. Cell Proteomics 11, O111.014902.
+
 Medzihradszky, K.F., and Chalkley, R.J. (2015). Lessons in de novo peptide sequencing by tandem mass spectrometry. Mass Spectrom Rev 34, 43–63.
 
 Miteva, Y.V., Budayeva, H.G., and Cristea, I.M. (2013). Proteomics-based methods for discovery, quantification, and validation of protein-protein interactions. Anal. Chem. 85, 749–768.
