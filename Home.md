@@ -6,7 +6,7 @@
 
 ### Relevant papers
 
-Download from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]
+_Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]_
 
 Aebersold, R., and Mann, M. (2016). Mass-spectrometric exploration of proteome structure and function. Nature 537, 347–355.
 
@@ -44,7 +44,7 @@ Szklarczyk, D., Franceschini, A., Kuhn, M., Simonovic, M., Roth, A., Minguez, P.
 
 Tsai, Y.-C., Greco, T.M., Boonmee, A., Miteva, Y., and Cristea, I.M. (2012). Functional proteomics establishes the interaction of SIRT7 with chromatin remodeling complexes and expands its role in regulation of RNA polymerase I transcription. Mol. Cell Proteomics 11, 60–76.
 
-Download from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]
+_Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]_
 
 ### Web applications used in the computer hands-on session
 
