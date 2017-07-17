@@ -4,6 +4,8 @@
 
 ## Course materials
 
+Some materials require password for downloading. Password is provided in class.
+
 ### Lectures
 
 * [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea
