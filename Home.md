@@ -16,6 +16,7 @@ Some materials require password for downloading. Password is provided in class.
 * [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf) by Dr. Greco
 * [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf) by Dr. Greco
 
+* [Hands-on in facility protocol](coming soon) by NIBB team
 ### Relevant papers
 
 _Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]_
