@@ -4,6 +4,16 @@
 
 ## Course materials
 
+### Lectures
+
+* [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea
+* [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf)
+
+### Hands-on tutorials
+
+* [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf)
+* [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf)
+
 ### Relevant papers
 
 _Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]_
