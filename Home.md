@@ -9,12 +9,12 @@ Some materials require password for downloading. Password is provided in class.
 ### Lectures
 
 * [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea
-* [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf)
+* [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf) by Dr. Cristea
 
 ### Hands-on tutorials
 
-* [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf)
-* [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf)
+* [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf) by Dr. Greco
+* [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf) by Dr. Greco
 
 ### Relevant papers
 
