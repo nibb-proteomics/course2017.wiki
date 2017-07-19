@@ -12,6 +12,7 @@ Some materials require password for downloading. Password is provided in class.
 ### Lectures
 
 * [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea
+  * [Lecture1: solved spectrum](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_msms_solved_spectrum.pdf)
 * [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf) by Dr. Cristea
 
 ### Hands-on tutorials
