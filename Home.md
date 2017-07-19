@@ -2,6 +2,9 @@
 
 ## Overview
 
+This is a practical course combining hands-on training and lectures in proteomics for three days. Students will be trained in the identification of proteins by mass spectrometry, including in-gel digestion of experimental samples, LC-MS/MS analysis, and data interpretation by bioinformatics techniques. Lectures range from the basics of LC-MS/MS to cutting-edge scientific topics in proteomics. 
+
+
 ## Course materials
 
 Some materials require password for downloading. Password is provided in class.
