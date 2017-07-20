@@ -14,15 +14,18 @@ Some materials require password for downloading. Password is provided in class.
 * [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea (Day 1)
   * [Lecture1: solved spectrum](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_msms_solved_spectrum.pdf)
 * [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf) by Dr. Cristea (Day 2)
-* [Lecture 3: coming soon]() by Dr. Cristea
-* [Lecture 4: coming soon]() by Dr. Greco
+* [Lecture 3: Protein interactions](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture3_protein_interactions_for_handouts.pdf) by Dr. Cristea
+* [Lecture 4: Protein posttranslational modifications](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:introduction_to_proteomic_analysis_of_ptm_tmg_20170721.pdf) by Dr. Greco
 
-### Hands-on tutorials
+### Hands-on tutorial (Proteomics informatics)
 
 * [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf) by Dr. Greco
 * [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf) by Dr. Greco
 
+### Hands-on in lab
+
 * [Hands-on in facility protocol](coming soon) by NIBB team
+
 ### Relevant papers
 
 _Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.php?id=protc17:index [password is provided in class]_
