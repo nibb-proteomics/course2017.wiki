@@ -80,3 +80,10 @@ _Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.
 * https://string-db.org/
 * https://software.broadinstitute.org/morpheus/
 
+### Questionnaire
+
+To students of the course:
+
+We would appreciate if you could give us your feedback!
+
+* [Questionnaire](https://goo.gl/forms/bYhAwUepEpePVTm02)
