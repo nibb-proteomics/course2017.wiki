@@ -7,7 +7,7 @@ This is a practical course combining hands-on training and lectures in proteomic
 
 ## Course materials
 
-Some materials require password for downloading. Password is provided in class.
+Some materials require password for downloading. 
 
 Log in first at the following page with account and password provided in class.
 http://133.48.62.157/wiki4/doku.php?id=protc17:index
