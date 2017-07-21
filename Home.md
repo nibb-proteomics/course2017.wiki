@@ -33,6 +33,7 @@ Results using Proteome Discoverer 2.2](http://133.48.62.157/wiki4/lib/exe/fetch.
 * [Hands-on in facility protocol](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:170718_hands-on_proteomics_protocol.pdf) by NIBB team
 * [SDS-PAGE results](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:20170719_sds-pages.pdf) SDS-PAGE images with excision aria marking by Group A, B, C and D
 * [[MS instrument parameters]]
+* [MS results](http://133.48.62.157/proteomics17/MSdata_170720.tgz) MS raw data of Group A, B, C and D.
 
 ### Relevant papers
 
