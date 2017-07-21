@@ -9,6 +9,9 @@ This is a practical course combining hands-on training and lectures in proteomic
 
 Some materials require password for downloading. Password is provided in class.
 
+Log in first at the following page with account and password provided in class.
+http://133.48.62.157/wiki4/doku.php?id=protc17:index
+
 ### Lectures
 
 * [Lecture 1: Introduction to Mass Spectrometry and Proteomics](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_introductiontomassspectrometry_handouts.pdf) by Dr. Cristea (Day 1)
