@@ -85,6 +85,13 @@ _Download PDF files from NIBB internal website: http://133.48.62.157/wiki4/doku.
 * https://string-db.org/
 * https://software.broadinstitute.org/morpheus/
 
+### Links to other useful tools
+
+* https://picky.mdc-berlin.de/ -- Design Tool for Targeted MS Experiments
+* https://portal.thermo-brims.com/index.php/component/users/?view=login -- Download Proteome Discoverer 60 day Demo (Free Registration Required)
+* http://prospector.ucsf.edu/prospector/cgi-bin/msform.cgi?form=msproduct -- Protein Prospector MS-Product
+* http://www.maxquant.org -- MaxQuant LFQ open source (free registration required)
+
 ### Questionnaire
 
 To students of the course:
