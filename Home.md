@@ -18,15 +18,16 @@ http://133.48.62.157/wiki4/doku.php?id=protc17:index
   * [Lecture1: solved spectrum](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture1_msms_solved_spectrum.pdf)
 * [Lecture 2: Protein quantification](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture2_protein_quantification_handouts.pdf) by Dr. Cristea (Day 2)
 * [Lecture 3: Protein interactions](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:lecture3_protein_interactions_for_handouts.pdf) by Dr. Cristea (Day 3)
-* [Lecture 4: Protein posttranslational modifications](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:introduction_to_proteomic_analysis_of_ptm_tmg_20170721.pdf) by Dr. Greco (Day 3)
+* [Lecture 4: Protein posttranslational modifications](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:intro_to_proteomic_analysis_of_ptm_tmg_20170721.pdf) by Dr. Greco (Day 3) (updated 2017-8-1)
 
 ### Hands-on tutorial (Proteomics informatics)
 
 * [Tutorial 1: Manual interpretation on MS/MS Spectra](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day1_manualdenovosequencing_tutorial_nibb_handouts.pdf) by Dr. Greco (Day 1)
+  * [Manual interpretation on MS/MS Spectra with answers](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:manual_de_novo_sequencing_tutorial_nibb_answers_170719.pdf) (updated 2017-8-1)
 * [Tutorial 2: Quantification: introduction to software](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:day2_label-freequantificationmstutorial_for_handouts.pdf) by Dr. Greco (Day 2)
 * [Tutorial 3-1: Bioinformatics Tutorial: Evaluation and Visualization of LFQ
-Results using Proteome Discoverer 2.2](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:bioinformatics_part1_tmg_20170721.pdf) by Dr. Greco (Day 3)
-* [Tutorial 3-2: Bioinformatics Tutorial: Bioinformatics Tutorial: Analysis of Quantitative MS data using Functional Protein Network and Ontology-based Analysis](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:bioinformatics_part2_tmg_20170721.pdf) by Dr. Greco (Day 3)
+Results using Proteome Discoverer 2.2](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:bioinformatics_part1_tmg_20170721b.pdf) by Dr. Greco (Day 3) (updated 2017-8-1)
+* [Tutorial 3-2: Bioinformatics Tutorial: Bioinformatics Tutorial: Analysis of Quantitative MS data using Functional Protein Network and Ontology-based Analysis](http://133.48.62.157/wiki4/lib/exe/fetch.php?media=protc17:bioinformatics_part2_tmg_20170721b.pdf) by Dr. Greco (Day 3) (updated 2017-8-1)
 
 ### Hands-on in lab
 
