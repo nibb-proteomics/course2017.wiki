@@ -103,4 +103,5 @@ We would appreciate if you could give us your feedback!
 
 ### Photo gallery
 
-[group_photo](http://133.48.62.157/wiki4/lib/exe/fetch.php?cache=&w=900&h=600&media=protc17:001_group_photo.jpg)
+* [group_photo](http://133.48.62.157/wiki4/lib/exe/fetch.php?cache=&w=900&h=600&media=protc17:001_group_photo.jpg)
+* [snap shots](http://www.nibb.ac.jp/gallery/proteomics2017/) password required
